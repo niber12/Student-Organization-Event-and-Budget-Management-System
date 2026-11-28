@@ -1,6 +1,6 @@
 # Student Organization Event and Budget Management System
 
-This is a beginner-level Web Programming 2 term project based on the submitted project proposal.
+
 
 The website uses:
 - PHP for the website functions
